@@ -1,4 +1,8 @@
-## Hi there 👋
+# 何者でもないものです。
+
+## Vibe Codingやりたいね。
+
+AIにコードを書かせることが出来ないですがよろしくお願いします。
 
 <!--
 **fkt-arch/fkt-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
